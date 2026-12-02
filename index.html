@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f3ee" />
+    <script>
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem('rhodas-theme'); } catch {}
+        const theme = saved === 'light' || saved === 'dark' ? saved : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
     <link rel="icon" type="image/jpeg" href="/images/portrait.jpg" />
     <meta name="description" content="Rhodas Demissew is a full-stack developer in Addis Ababa building dependable business systems, APIs, and learning platforms." />
     <title>Rhodas Demissew — Full-Stack Developer</title>

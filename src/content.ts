@@ -11,7 +11,13 @@ export const profile = {
   cv: '/Rhodas_Demissew_CV_Impact.pdf',
   portrait: '/images/portrait-cutout.png',
   headline: 'Practical software for your business, built around the people who use it.',
-  introduction: 'I build web applications, APIs, and learning platforms that turn operational needs into clear, dependable tools. My work spans enterprise systems in .NET and Angular, as well as Moodle platforms used for learning and administration.'
+  introduction: "I'm Rhodas Demissew, a full-stack developer based in Addis Ababa, Ethiopia. I build software for work that has become too manual, fragmented, or difficult to access, connecting backend services, everyday processes, and clear interfaces.",
+  aboutHeadline: "Software that connects people, processes, and learning.",
+  about: [
+  "My enterprise work includes digitizing pension workflows at Systems Edge Solutions and developing utility billing features for a UNICEF project serving rural Ethiopia at DAFTech. These projects shape how I approach development: understand what people need to get done, turn repeated rules into dependable software, and make the information they need easier to use.",
+  "Education is another important part of my work. I've connected Moodle grades to a Student Information System, worked on an inclusive LMS with text-to-speech support, and developed Systems - First AI to help teachers prepare lessons and assessments across subjects. I'm interested in AI that fits into real teaching workflows and gives educators control over what learners receive.",
+  "I work across APIs, databases, user interfaces, and deployment, and I value the collaboration needed to connect them. My contribution to the HiLCoE Research Management System also reflects that interest: helping students and academic staff follow submissions and research progress through a shared workflow. I want the systems I build to make everyday work clearer and easier to manage."
+]
 };
 
 export const projects = [

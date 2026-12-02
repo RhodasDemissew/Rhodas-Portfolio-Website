@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { certifications, experience, profile, projects, recommendations, services } from './content';
 import './styles.css';
+import './enhancements.css';
 
 const contactAccessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY?.trim();
 
@@ -19,6 +20,60 @@ function ExternalLink({ children, title, ...props }: React.AnchorHTMLAttributes<
 
 function App() {
   const [menuOpen, setMenuOpen] = React.useState(false);
+  const [theme, setTheme] = React.useState<'light' | 'dark'>(() => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+  const manualTheme = React.useRef(false);
+  const toggleTheme = () => {
+    manualTheme.current = true;
+    const next = theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    setTheme(next);
+    try { localStorage.setItem('rhodas-theme', next); } catch { /* Theme still works when storage is unavailable. */ }
+  };
+  React.useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const followSystem = () => {
+      if (manualTheme.current) return;
+      try { const saved = localStorage.getItem('rhodas-theme'); if (saved === 'light' || saved === 'dark') return; } catch { /* Follow the system when storage is unavailable. */ }
+      const next = media.matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = next;
+      setTheme(next);
+    };
+    media.addEventListener('change', followSystem);
+    return () => media.removeEventListener('change', followSystem);
+  }, []);
+  React.useEffect(() => {
+    document.documentElement.style.colorScheme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101c1f' : '#f5f3ee');
+  }, [theme]);
+  React.useEffect(() => {
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (media.matches || !('IntersectionObserver' in window)) return;
+    const elements = document.querySelectorAll<HTMLElement>('.section-heading, .intro-grid, .project-study, .service-card, .timeline-item, .recommendation-link, .education-content, .contact-intro');
+    const showAll = () => elements.forEach(el => { el.classList.remove('motion-pending'); el.classList.add('motion-visible'); });
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('motion-pending');
+      entry.target.classList.add('motion-visible');
+      observer.unobserve(entry.target);
+    }), { threshold: 0, rootMargin: '0px 0px -24px 0px' });
+    elements.forEach(el => {
+      if (el.getBoundingClientRect().bottom > 0 && el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('motion-pending');
+      observer.observe(el);
+    });
+    const revealFocused = (event: FocusEvent) => {
+      if (!(event.target instanceof Element)) return;
+      const element = event.target.closest('.motion-pending');
+      if (!element) return;
+      element.classList.remove('motion-pending');
+      element.classList.add('motion-visible');
+      observer.unobserve(element);
+    };
+    document.addEventListener('focusin', revealFocused);
+    const motionChanged = () => { if (media.matches) { observer.disconnect(); showAll(); } };
+    media.addEventListener('change', motionChanged);
+    return () => { observer.disconnect(); showAll(); media.removeEventListener('change', motionChanged); document.removeEventListener('focusin', revealFocused); };
+  }, []);
   const [contactStatus, setContactStatus] = React.useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [preview, setPreview] = React.useState<{ src: string; alt: string; title: string } | null>(null);
   const previewDialog = React.useRef<HTMLDialogElement>(null);
@@ -67,6 +122,10 @@ function App() {
           <a href="#work" onClick={closeMenu}>Work</a><a href="#services" onClick={closeMenu}>Services</a><a href="#experience" onClick={closeMenu}>Experience</a><a href="#about" onClick={closeMenu}>About</a>
           <a className="nav-contact" href="#contact" onClick={closeMenu}>Get in touch <Arrow diagonal /></a>
         </nav>
+        <button className="theme-toggle" type="button" onClick={toggleTheme} aria-pressed={theme === 'dark'} aria-label="Dark mode" title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}>
+          {theme === 'dark' ? <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg>}
+          <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
+        </button>
       </div>
     </header>
 
@@ -84,7 +143,15 @@ function App() {
         </div>
       </section>
 
-      <section className="intro section" id="about" aria-labelledby="intro-title"><div className="container intro-grid"><div><p className="section-kicker">ABOUT</p><h2 id="intro-title">Technology should make work feel simpler.</h2></div><div className="intro-body"><p>{profile.introduction}</p><p>I work across the stack, from data and APIs to the interfaces people rely on. I care about understanding the workflow first, then building a solution that fits it.</p><div className="skill-row" aria-label="Core technologies"><span>.NET & C#</span><span>Angular & React</span><span>Moodle</span><span>Node.js</span><span>SQL & MongoDB</span></div></div></div></section>
+      <section className="intro section" id="about" aria-labelledby="intro-title">
+        <div className="container intro-grid">
+          <div className="about-heading"><p className="section-kicker">ABOUT ME</p><h2 id="intro-title">{profile.aboutHeadline}</h2></div>
+          <div className="intro-body">
+            {[profile.introduction, ...profile.about].map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+            <div className="skill-row" aria-label="Core technologies"><span>.NET &amp; C#</span><span>Angular &amp; React</span><span>Laravel</span><span>Moodle</span><span>Node.js</span><span>SQL &amp; MongoDB</span></div>
+          </div>
+        </div>
+      </section>
 
       <section className="work section" id="work" aria-labelledby="work-title">
         <div className="container">
