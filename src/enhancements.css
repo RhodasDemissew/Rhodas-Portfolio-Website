@@ -100,3 +100,28 @@
   .motion-pending { opacity: 1; transform: none; }
   .theme-toggle { display: none; }
 }
+
+/* Readable employment cards: labels stay compact; explanations use the width. */
+.timeline-location { margin: 6px 0 0; color: #627a73; font-size: 13px; line-height: 1.5; }
+.experience-overview { margin: 18px 0; color: #345c54; font-size: 17px; font-weight: 500; line-height: 1.65; }
+.experience-breakdown { border-top: 1px solid #e0e6df; }
+.experience-row { display: grid; grid-template-columns: 148px minmax(0,1fr); gap: 20px; padding: 18px 0; border-bottom: 1px solid #e0e6df; }
+.experience-row h4 { margin: 2px 0 0; font-size: 12px; line-height: 1.6; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #34675a; }
+.experience-row p,.experience-row ul { margin: 0; font-size: 16px; line-height: 1.7; color: #425e56; }
+.experience-row ul { padding-left: 19px; }
+.experience-row li + li { margin-top: 8px; }
+.experience-row li::marker { color: #548775; }
+.experience-stack { margin-top: 18px; }
+.experience-stack span { font-size: 12px; padding: 5px 8px; }
+[data-theme="dark"] .timeline-location { color: #a7bfb6; }
+[data-theme="dark"] .experience-overview { color: #c7e1d7; }
+[data-theme="dark"] .experience-breakdown,[data-theme="dark"] .experience-row { border-color: #35504e; }
+[data-theme="dark"] .experience-row h4 { color: #a4e3ce; }
+[data-theme="dark"] .experience-row p,[data-theme="dark"] .experience-row ul { color: #c3d6cf; }
+[data-theme="dark"] .experience-row li::marker { color: #91cbb6; }
+@media(max-width:700px) {
+  .experience-row { grid-template-columns: 1fr; gap: 8px; padding: 18px 0; }
+  .experience-row h4 { margin: 0; }
+  .experience-row p,.experience-row ul { font-size: 16px; }
+  .experience-overview { font-size: 16px; }
+}

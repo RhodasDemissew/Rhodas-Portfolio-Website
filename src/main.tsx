@@ -195,8 +195,17 @@ function App() {
           <div className="experience-heading"><p className="section-kicker">EXPERIENCE</p><h2 id="experience-title">Work shaped by the people who use it.</h2></div>
           <div className="timeline">
             {experience.map(job => <article className="timeline-item" key={job.organization}>
-              <header className="timeline-item-header"><div><h3>{job.role}</h3><p className="timeline-org">{job.organization}</p></div><p className="timeline-period">{job.period}</p></header>
-              <p className="timeline-description">{job.description}</p>
+              <header className="timeline-item-header">
+                <div><h3>{job.role}</h3><p className="timeline-org">{job.organization}</p><p className="timeline-location">{job.location}</p></div>
+                <p className="timeline-period">{job.period}</p>
+              </header>
+              <p className="experience-overview">{job.overview}</p>
+              <div className="experience-breakdown">
+                <section className="experience-row"><h4>The problem</h4><p>{job.problem}</p></section>
+                <section className="experience-row"><h4>My contribution</h4><ul>{job.contributions.map(item => <li key={item}>{item}</li>)}</ul></section>
+                <section className="experience-row experience-outcomes"><h4>What it improves</h4><ul>{job.improvements.map(item => <li key={item}>{item}</li>)}</ul></section>
+              </div>
+              <div className="tags experience-stack" aria-label="Technologies used">{job.stack.map(item => <span key={item}>{item}</span>)}</div>
             </article>)}
           </div>
         </div>

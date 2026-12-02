@@ -151,6 +151,24 @@ export const experience = [
       "Contribute to digitizing pension workflows previously handled through manual calculations, building application features for private and government institutions in Ethiopia.",
       "Translate pension-processing requirements into ASP.NET Core/C# services and APIs, enabling calculation rules to be applied through a repeatable digital process.",
       "Develop React interfaces and backend integrations within a microservice-based architecture, bringing processing tasks into shared applications and reducing reliance on repeated manual handling."
+    ],
+    "overview": "Digitizing social security pension workflows for private and government institutions in Ethiopia.",
+    "problem": "Staff relied on manual pension calculations and separate processing steps, repeatedly applying rules and gathering information without a dedicated system for these workflows.",
+    "contributions": [
+      "Build ASP.NET Core and C# services that translate pension-processing requirements into application features and calculation logic.",
+      "Develop React interfaces and connect them to backend APIs within a microservice-based architecture.",
+      "Bring calculation and case-processing tasks into shared digital workflows with the development team."
+    ],
+    "improvements": [
+      "Calculation rules can be applied through a repeatable digital process.",
+      "Staff can manage processing tasks with less reliance on repeated manual handling."
+    ],
+    "stack": [
+      "ASP.NET Core",
+      "C#",
+      "React",
+      "REST APIs",
+      "Microservices"
     ]
   },
   {
@@ -163,6 +181,24 @@ export const experience = [
       "Developed utility billing and customer-management features for a UNICEF project serving rural areas of Ethiopia, giving staff structured digital workflows for billing and operational records.",
       "Implemented fixed, percentage-based, and consumption-based billing rules with automated penalties, reducing the need to calculate recurring charges and late fees manually.",
       "Built .NET 8/Angular features and APIs across customer, finance, HR, budget, and technical modules; supported IIS deployment, SSL configuration, and production troubleshooting."
+    ],
+    "overview": "Utility billing and customer management for a UNICEF project serving rural areas of Ethiopia.",
+    "problem": "Utility teams needed a consistent way to calculate bills and penalties while managing customer, financial, and operational information across separate workflows.",
+    "contributions": [
+      "Implement fixed, percentage-based, and consumption-based billing rules with automated penalties.",
+      "Develop .NET 8 and Angular features and APIs across customer, finance, HR, budget, and technical modules.",
+      "Support IIS deployment, SSL configuration, and production troubleshooting."
+    ],
+    "improvements": [
+      "Recurring charges and late fees are calculated in software rather than repeatedly by hand.",
+      "Related customer and operational records follow structured digital workflows."
+    ],
+    "stack": [
+      ".NET 8",
+      "Angular",
+      "EF Core",
+      "SQL Server",
+      "IIS"
     ]
   },
   {
@@ -175,6 +211,27 @@ export const experience = [
       "Build and administer an inclusive Moodle-based learning platform, incorporating text-to-speech support so learners can engage with written content through audio as well as reading.",
       "Develop Systems - First AI to generate subject-tailored lessons from uploaded course materials and provide AI grading and feedback, with teachers retaining final approval.",
       "Developed a Moodle-connected SIS to simplify access to student records and grades; maintain courses, roles, permissions, backups, scheduled tasks, and platform support."
+    ],
+    "overview": "Inclusive learning tools and connected academic administration for students, teachers, and staff.",
+    "problem": "Learners need more ways to access written content, while teachers face repeated lesson preparation, marking, and fragmented academic reporting.",
+    "contributions": [
+      "Customize Moodle courses, navigation, roles, and text-to-speech support for a more inclusive learning experience.",
+      "Develop Systems - First AI: uploaded materials become subject-tailored lessons, with AI grading and final teacher approval.",
+      "Connect Moodle grades to the Student Information System for clearer access to academic information.",
+      "Maintain scheduled tasks, backups, database operations, and platform support."
+    ],
+    "improvements": [
+      "Learners can engage with written content through audio as well as reading.",
+      "AI reduces repetitive preparation and initial marking while teachers retain control.",
+      "Students and staff can access grades through focused reporting views."
+    ],
+    "stack": [
+      "Moodle",
+      "PHP",
+      "JavaScript",
+      "MySQL",
+      "Text-to-speech",
+      "AI integration"
     ]
   }
 ];
