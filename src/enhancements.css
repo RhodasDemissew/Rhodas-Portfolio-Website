@@ -47,6 +47,7 @@
 [data-theme="dark"] .project-study,[data-theme="dark"] .timeline-item,[data-theme="dark"] .contact-form,[data-theme="dark"] .image-dialog { background: #192a2d; border-color: #35504e; color: #e5f0ec; }
 [data-theme="dark"] .project-top { background: #1e3336; border-color: #35504e; }
 [data-theme="dark"] .project-visual { background: #243a3c; }
+[data-theme="dark"] .portrait-frame { background: transparent; border: 0; box-shadow: none; }
 [data-theme="dark"] .project-foot { border-color: #35504e; }
 [data-theme="dark"] .project-overline,[data-theme="dark"] .project-role,[data-theme="dark"] .timeline-period,[data-theme="dark"] .timeline-org { color: #a8d8c9; }
 [data-theme="dark"] .project-description,[data-theme="dark"] .project-details p,[data-theme="dark"] .timeline-item > .timeline-description { color: #c3d6cf; }
