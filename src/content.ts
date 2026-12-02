@@ -37,7 +37,18 @@ export const projects = [
     "repository": "https://github.com/RhodasDemissew/SIS",
     "image": "/images/sis.png",
     "imageAlt": "Student Information System dashboard showing academic information",
-    "note": "Implementation available on GitHub."
+    "note": "Implementation available on GitHub.",
+    "challenge": "Staff and learners needed a clear view of student records and Moodle grades without repeatedly navigating separate administrative and course workflows.",
+    "approach": [
+      "Built a React interface with Laravel APIs for student admission records and role-controlled views for administrators, teachers, and students.",
+      "Connected Moodle web services to retrieve course and grade information, with performance summaries and exports for reporting.",
+      "Used cached Moodle data and pooled requests to avoid repeating expensive course and enrollment lookups."
+    ],
+    "benefits": [
+      "Student administration and learning results are accessible through one focused interface.",
+      "Staff can review and export academic information with fewer separate lookups and less manual collection.",
+      "Students can access the results relevant to them."
+    ]
   },
   {
     "number": "02",
@@ -59,7 +70,18 @@ export const projects = [
     "repository": null,
     "image": "/images/billing.jpg",
     "imageAlt": "DAFTech utility billing interface showing consumption tariffs",
-    "note": "UNICEF project delivered through DAFTech; source code is confidential."
+    "note": "UNICEF project delivered through DAFTech; source code is confidential.",
+    "challenge": "Rural utility teams needed consistent billing calculations and a structured way to manage customer, financial, and operational information within a UNICEF project.",
+    "approach": [
+      "Implemented fixed, percentage-based, and consumption-based billing rules with automated penalties as part of the DAFTech project team.",
+      "Contributed .NET 8 and Angular features and REST APIs across customer management, finance, HR, budget, and technical modules.",
+      "Supported IIS deployment, SSL configuration, and production troubleshooting."
+    ],
+    "benefits": [
+      "Recurring charges and penalties follow rules applied in software instead of repeated manual calculation.",
+      "Customer and operational information can be maintained through shared digital workflows.",
+      "Utility staff have a more structured process for day-to-day billing administration."
+    ]
   },
   {
     "number": "03",
@@ -81,7 +103,18 @@ export const projects = [
     "repository": null,
     "image": "/images/lms-platform.png",
     "imageAlt": "Ecamel Education Center Moodle homepage with course navigation and learning platform introduction",
-    "note": "Ongoing development and administration at Dr. Nega Education Center."
+    "note": "Ongoing development and administration at Dr. Nega Education Center.",
+    "challenge": "Online materials need to be accessible and easy to navigate, while teachers need practical ways to prepare content, follow progress, and manage course administration.",
+    "approach": [
+      "Customize Moodle courses, navigation, roles, and permissions, with text-to-speech support for written learning materials.",
+      "Integrate Systems - First AI for lesson generation and AI grading, with teachers retaining publishing and final assessment approval.",
+      "Connect academic reporting through the SIS and support scheduled tasks, backups, database operations, and troubleshooting."
+    ],
+    "benefits": [
+      "Learners have an audio route into written course content.",
+      "Teachers can organize learning and access academic information through connected tools.",
+      "AI-assisted preparation and marking address repetitive work while keeping educators in control."
+    ]
   },
   {
     "number": "04",
@@ -103,7 +136,18 @@ export const projects = [
     "repository": "https://github.com/RhodasDemissew/AI-Agentic-English-Tutor",
     "image": "/images/systems-first-ai.png",
     "imageAlt": "Systems - First AI biology lesson showing research ethics vocabulary and interactive learning cards",
-    "note": "Active development. Teachers review generated lessons and retain final approval of assessment results."
+    "note": "Active development. Teachers review generated lessons and retain final approval of assessment results.",
+    "challenge": "Creating a lesson from course material means drafting objectives, explanations, examples, activities, and assessments, then marking learner work and providing feedback. Repeating these steps manually takes time from teaching and individual support.",
+    "approach": [
+      "Teachers upload source files and choose the subject, grade, and learner level; agentic AI creates a tailored lesson with explanations, examples, practice, audio, quizzes, and assessments.",
+      "AI grades learner submissions against assessment rubrics and provides feedback within the Moodle workflow.",
+      "Teachers review and edit lessons before publishing, then review, adjust, and give final approval to assessment results."
+    ],
+    "benefits": [
+      "Teachers start with their own material and review a prepared lesson instead of drafting every element manually.",
+      "AI handles initial marking and feedback, leaving teachers more room to focus on teaching and final decisions.",
+      "Lesson content, submissions, feedback, and grades remain connected in Moodle."
+    ]
   },
   {
     "number": "05",
@@ -124,7 +168,18 @@ export const projects = [
     "repository": "https://github.com/RhodasDemissew/HiLCoE-RMS",
     "image": "/images/rms.png",
     "imageAlt": "HiLCoE Research Management System showing research submissions and history",
-    "note": "Team capstone project; backend contributor."
+    "note": "Team capstone project; backend contributor.",
+    "challenge": "Research students and academic staff need to track successive submissions, revisions, and approvals without losing the current document version or visibility of pending milestones.",
+    "approach": [
+      "Contributed backend services for researcher management and submission tracking using Node.js, Express, MongoDB, and REST APIs.",
+      "Participated in requirements analysis, system design, and collaborative development as a backend contributor.",
+      "The wider team system connects versioned submissions, milestone prerequisites, advisor notifications, review workflows, and defense scheduling."
+    ],
+    "benefits": [
+      "Versioned submissions make document revisions easier to distinguish.",
+      "Explicit milestones and prerequisite checks make research progress and pending steps more visible.",
+      "Notifications and shared workflows support coordination between students and academic staff."
+    ]
   }
 ];
 

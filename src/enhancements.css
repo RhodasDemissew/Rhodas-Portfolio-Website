@@ -125,3 +125,21 @@
   .experience-row p,.experience-row ul { font-size: 16px; }
   .experience-overview { font-size: 16px; }
 }
+
+/* Selected work keeps its image-led, three-part case-study layout. */
+.project-details { align-items: start; }
+.project-details ul { margin: 0; padding-left: 18px; color: #425d59; font-size: 15px; line-height: 1.75; }
+.project-details li + li { margin-top: 12px; }
+.project-details li::marker { color: #548775; }
+.project-details .work-benefits { padding: 18px; border-radius: 8px; background: #edf4ed; border-top: 3px solid #7aab94; }
+.project-details .work-benefits h4 { margin-bottom: 12px; }
+[data-theme="dark"] .project-details ul { color: #c3d6cf; }
+[data-theme="dark"] .project-details li::marker { color: #91cbb6; }
+[data-theme="dark"] .project-details .work-benefits { background: #203b35; border-color: #609f86; }
+@media(max-width:950px) and (min-width:701px) {
+  .project-details .work-benefits { grid-template-columns: 162px minmax(0,1fr); }
+}
+@media(max-width:700px) {
+  .project-details ul { font-size: 16px; line-height: 1.7; }
+  .project-details .work-benefits { padding: 16px; }
+}

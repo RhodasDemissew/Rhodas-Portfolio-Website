@@ -175,9 +175,9 @@ function App() {
                 </div>}
               </div>
               <div className="project-details">
-                <section><h4><span aria-hidden="true">01</span> The problem</h4><p>{project.problem}</p></section>
-                <section><h4><span aria-hidden="true">02</span> How I helped solve it</h4><p>{project.solution}</p></section>
-                <section><h4><span aria-hidden="true">03</span> What it improves</h4><p>{project.improvement}</p></section>
+                <section className="work-challenge"><h4><span aria-hidden="true">01</span> The challenge</h4><p>{project.challenge}</p></section>
+                <section className="work-approach"><h4><span aria-hidden="true">02</span> The approach</h4><ul>{project.approach.map(item => <li key={item}>{item}</li>)}</ul></section>
+                <section className="work-benefits"><h4><span aria-hidden="true">03</span> Why it matters</h4><ul>{project.benefits.map(item => <li key={item}>{item}</li>)}</ul></section>
               </div>
               <footer className="project-foot">
                 <div className="project-meta"><div className="tags" aria-label="Technologies">{project.stack.map(item => <span key={item}>{item}</span>)}</div>{project.note && <p className="project-note">{project.note}</p>}</div>
