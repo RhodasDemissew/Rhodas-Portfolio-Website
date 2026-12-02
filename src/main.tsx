@@ -123,7 +123,17 @@ function App() {
 
       <section className="services section" id="services" aria-labelledby="services-title"><div className="container"><div className="section-heading light"><div><p className="section-kicker">HOW I CAN HELP</p><h2 id="services-title">The right help, from build to upkeep.</h2></div></div><div className="service-grid">{services.map(service => <article className="service-card" key={service.number}><span>{service.number} /</span><h3>{service.title}</h3><p>{service.description}</p><span className="service-arrow" aria-hidden="true">↗</span></article>)}</div></div></section>
 
-      <section className="experience section" id="experience" aria-labelledby="experience-title"><div className="container experience-grid"><div className="experience-heading"><p className="section-kicker">EXPERIENCE</p><h2 id="experience-title">Work shaped by the people who use it.</h2></div><div className="timeline">{experience.map(job => <article className="timeline-item" key={job.organization}><p className="timeline-period">{job.period}</p><h3>{job.role}</h3><p className="timeline-org">{job.organization}</p><p>{job.description}</p></article>)}</div></div></section>
+      <section className="experience section" id="experience" aria-labelledby="experience-title">
+        <div className="container experience-grid">
+          <div className="experience-heading"><p className="section-kicker">EXPERIENCE</p><h2 id="experience-title">Work shaped by the people who use it.</h2></div>
+          <div className="timeline">
+            {experience.map(job => <article className="timeline-item" key={job.organization}>
+              <header className="timeline-item-header"><div><h3>{job.role}</h3><p className="timeline-org">{job.organization}</p></div><p className="timeline-period">{job.period}</p></header>
+              <p className="timeline-description">{job.description}</p>
+            </article>)}
+          </div>
+        </div>
+      </section>
 
       <section className="recommendations section" id="recommendations" aria-labelledby="recommendations-title"><div className="container recommendations-grid"><div><p className="section-kicker">RECOMMENDATIONS</p><h2 id="recommendations-title">In the words of people I’ve worked with.</h2><p>Read the full letters in Google Docs.</p></div><div className="recommendation-list">{recommendations.map(item => <ExternalLink className="recommendation-link" key={item.source} href={item.url}><span><strong>{item.source}</strong><small>{item.context}</small></span><Arrow diagonal /></ExternalLink>)}</div></div></section>
 

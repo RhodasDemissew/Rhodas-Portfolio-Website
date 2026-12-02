@@ -64,7 +64,7 @@ export const projects = [
     "role": "LMS Developer & Administrator | DNEC",
     "description": "An evolving Moodle learning environment with text-to-speech support, clearer learning workflows, and AI-assisted teaching tools.",
     "problem": "Providing online materials alone does not make a learning platform inclusive. Learners may benefit from hearing written content, and confusing navigation can make it difficult to find activities or understand the next step. Teachers also need manageable ways to organize content and support students without adding unnecessary administrative work.",
-    "solution": "Customize and administer Moodle courses, navigation, roles, permissions, and learning workflows. Work includes text-to-speech support and AI-assisted lesson tools, with teachers retaining review and publishing responsibility. Connect academic reporting through the SIS and support the underlying platform through scheduled tasks, backups, database operations, and troubleshooting.",
+    "solution": "Customize and administer Moodle courses, navigation, roles, permissions, and learning workflows. Work includes text-to-speech support and Systems - First AI for subject-adaptive lesson preparation, with teachers retaining review and publishing responsibility. Connect academic reporting through the SIS and support the underlying platform through scheduled tasks, backups, database operations, and troubleshooting.",
     "improvement": "Offers an additional audio route into written learning materials and supports a more organized experience for learners and teachers. AI-assisted preparation addresses repetitive content-development work, while connected academic information helps staff follow progress.",
     "stack": [
       "Moodle",
@@ -75,19 +75,19 @@ export const projects = [
       "AI integration"
     ],
     "repository": null,
-    "image": null,
-    "imageAlt": "",
+    "image": "/images/lms-platform.png",
+    "imageAlt": "Ecamel Education Center Moodle homepage with course navigation and learning platform introduction",
     "note": "Ongoing development and administration at Dr. Nega Education Center."
   },
   {
     "number": "04",
-    "title": "AI English Lessons - Moodle Activity",
-    "category": "AI in education",
+    "title": "Systems - First AI",
+    "category": "Subject-adaptive learning",
     "role": "Developer",
-    "description": "A teacher-controlled workflow that turns course source materials into structured English lessons and keeps learner activities inside Moodle.",
-    "problem": "Teachers preparing an English lesson must adapt source material into several learning activities, prepare audio, organize assessments, and manage learner submissions. Doing these steps across separate tools adds repeated preparation and coordination. Students also need a clear route through reading, listening, speaking, and writing activities.",
-    "solution": "Developed a native Moodle activity with staged AI-assisted lesson generation from uploaded course materials. Teachers review and edit drafts before publishing. The local implementation includes generated or uploaded audio, text responses, voice-recording submissions, quizzes, assessment workflows, and a final Moodle gradebook result. Published content and audio are stored for reuse, and teachers can review assessment results and adjust skill scores.",
-    "improvement": "Brings lesson preparation, review, delivery, and learner work into one Moodle activity. Reusing published materials avoids regenerating the lesson every time a learner opens it. Students can work through multiple English skills and submit work in the course, while teachers retain control over the published lesson and assessment review.",
+    "description": "A subject-adaptive Moodle activity that turns course materials into structured lessons, practice, and assessments across the curriculum.",
+    "problem": "Teachers need lessons that fit the subject, grade level, and learning objectives of their course. An English-only activity cannot represent every subject through the same four language skills. Preparing explanations, examples, practice, audio, and assessments separately also adds repeated work and can disconnect learning activities from the source material.",
+    "solution": "Extended the original English lesson activity into a subject-adaptive system. Teachers select the subject and grade level and upload course materials; lessons are organized around subject-relevant learning strands and rubrics rather than a fixed English-only structure. The Moodle activity brings together learning objectives, explanations, vocabulary, worked examples, learner submissions, practice, quizzes, and gradebook integration. Teachers review drafts before publishing and retain control of assessment review. The biology lesson shown here demonstrates the broader subject focus.",
+    "improvement": "Allows the same lesson workflow to support different subjects without forcing every course into an English lesson format. Teachers can prepare and review content in one place, and learners can move through organized explanations, activities, and assessments inside Moodle. Published content and audio are reused across learners. Practical learning strands can remain under teacher assessment rather than relying on automated scoring.",
     "stack": [
       "Moodle",
       "PHP",
@@ -97,8 +97,8 @@ export const projects = [
       "Docker"
     ],
     "repository": "https://github.com/RhodasDemissew/AI-Agentic-English-Tutor",
-    "image": null,
-    "imageAlt": "",
+    "image": "/images/systems-first-ai.png",
+    "imageAlt": "Systems - First AI biology lesson showing research ethics vocabulary and interactive learning cards",
     "note": "Active development. Teachers review generated lessons and assessment results before wider classroom use."
   },
   {
@@ -166,10 +166,10 @@ export const experience = [
     "role": "LMS Developer & Administrator",
     "organization": "Dr. Nega Education Center (DNEC)",
     "location": "Part-Time, Remote | Employer in Ohio, USA",
-    "description": "Building a more inclusive Moodle-based learning environment that addresses both access to learning materials and the administrative work behind teaching. Text-heavy content can create barriers for learners who benefit from listening, while teachers need practical ways to prepare activities and follow student progress. My work includes text-to-speech support and AI-assisted learning tools, alongside course organization, navigation, roles, permissions, and platform administration. I also developed a connected Student Information System so staff and learners can access Moodle grade information through focused interfaces. The goal is to offer more ways to engage with course content, make academic information easier to understand, and reduce repetitive preparation and reporting work. Ongoing maintenance includes scheduled tasks, backups, database support, and troubleshooting.",
+    "description": "Building a more inclusive Moodle-based learning environment that addresses both access to learning materials and the administrative work behind teaching. Text-heavy content can create barriers for learners who benefit from listening, while teachers need practical ways to prepare activities and follow student progress. My work includes text-to-speech support and Systems - First AI, a subject-adaptive lesson tool spanning different subjects, alongside course organization, navigation, roles, permissions, and platform administration. I also developed a connected Student Information System so staff and learners can access Moodle grade information through focused interfaces. The goal is to offer more ways to engage with course content, make academic information easier to understand, and reduce repetitive preparation and reporting work. Ongoing maintenance includes scheduled tasks, backups, database support, and troubleshooting.",
     "bullets": [
       "Build and administer an inclusive Moodle-based learning platform, incorporating text-to-speech support so learners can engage with written content through audio as well as reading.",
-      "Develop AI-assisted lesson workflows with teacher review and publishing, addressing the time required to prepare reading, listening, speaking, and writing activities.",
+      "Develop Systems - First AI, a subject-adaptive Moodle lesson tool with teacher review and publishing, extending AI-assisted preparation beyond English to subject-relevant activities and assessments.",
       "Developed a Moodle-connected SIS to simplify access to student records and grades; maintain courses, roles, permissions, backups, scheduled tasks, and platform support."
     ]
   }
