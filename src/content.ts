@@ -15,7 +15,7 @@ export const profile = {
   aboutHeadline: "Software that connects people, processes, and learning.",
   about: [
   "My enterprise work includes digitizing pension workflows at Systems Edge Solutions and developing utility billing features for a UNICEF project serving rural Ethiopia at DAFTech. These projects shape how I approach development: understand what people need to get done, turn repeated rules into dependable software, and make the information they need easier to use.",
-  "Education is another important part of my work. I've connected Moodle grades to a Student Information System, worked on an inclusive LMS with text-to-speech support, and developed Systems - First AI to help teachers prepare lessons and assessments across subjects. I'm interested in AI that fits into real teaching workflows and gives educators control over what learners receive.",
+  "Education is another important part of my work. I've connected Moodle grades to a Student Information System, worked on an inclusive LMS with text-to-speech support, and developed Systems - First AI to turn uploaded course materials into subject-tailored lessons and provide AI grading, with teachers retaining final approval. I'm interested in AI that fits into real teaching workflows and gives educators control over what learners receive.",
   "I work across APIs, databases, user interfaces, and deployment, and I value the collaboration needed to connect them. My contribution to the HiLCoE Research Management System also reflects that interest: helping students and academic staff follow submissions and research progress through a shared workflow. I want the systems I build to make everyday work clearer and easier to manage."
 ]
 };
@@ -70,7 +70,7 @@ export const projects = [
     "role": "LMS Developer & Administrator | DNEC",
     "description": "An evolving Moodle learning environment with text-to-speech support, clearer learning workflows, and AI-assisted teaching tools.",
     "problem": "Providing online materials alone does not make a learning platform inclusive. Learners may benefit from hearing written content, and confusing navigation can make it difficult to find activities or understand the next step. Teachers also need manageable ways to organize content and support students without adding unnecessary administrative work.",
-    "solution": "Customize and administer Moodle courses, navigation, roles, permissions, and learning workflows. Work includes text-to-speech support and Systems - First AI for subject-adaptive lesson preparation, with teachers retaining review and publishing responsibility. Connect academic reporting through the SIS and support the underlying platform through scheduled tasks, backups, database operations, and troubleshooting.",
+    "solution": "Customize and administer Moodle courses, navigation, roles, permissions, and learning workflows. Work includes text-to-speech support and Systems - First AI for lesson generation and AI grading, with teachers retaining review, publishing, and final approval. Connect academic reporting through the SIS and support the underlying platform through scheduled tasks, backups, database operations, and troubleshooting.",
     "improvement": "Offers an additional audio route into written learning materials and supports a more organized experience for learners and teachers. AI-assisted preparation addresses repetitive content-development work, while connected academic information helps staff follow progress.",
     "stack": [
       "Moodle",
@@ -88,12 +88,12 @@ export const projects = [
   {
     "number": "04",
     "title": "Systems - First AI",
-    "category": "Subject-adaptive learning",
+    "category": "Agentic AI for teaching",
     "role": "Developer",
-    "description": "A subject-adaptive Moodle activity that turns course materials into structured lessons, practice, and assessments across the curriculum.",
-    "problem": "Teachers need lessons that fit the subject, grade level, and learning objectives of their course. An English-only activity cannot represent every subject through the same four language skills. Preparing explanations, examples, practice, audio, and assessments separately also adds repeated work and can disconnect learning activities from the source material.",
-    "solution": "Extended the original English lesson activity into a subject-adaptive system. Teachers select the subject and grade level and upload course materials; lessons are organized around subject-relevant learning strands and rubrics rather than a fixed English-only structure. The Moodle activity brings together learning objectives, explanations, vocabulary, worked examples, learner submissions, practice, quizzes, and gradebook integration. Teachers review drafts before publishing and retain control of assessment review. The biology lesson shown here demonstrates the broader subject focus.",
-    "improvement": "Allows the same lesson workflow to support different subjects without forcing every course into an English lesson format. Teachers can prepare and review content in one place, and learners can move through organized explanations, activities, and assessments inside Moodle. Published content and audio are reused across learners. Practical learning strands can remain under teacher assessment rather than relying on automated scoring.",
+    "description": "Upload course material. Agentic AI creates a subject-tailored lesson and grades learner work, with teachers retaining final approval.",
+    "problem": "Teachers spend substantial preparation time turning course material into learning objectives, explanations, examples, practice, and assessments. They then need to mark learner work and provide feedback. Doing each step manually creates a repeated workload for every topic and class, leaving less time for teaching and individual support.",
+    "solution": "Built a native Moodle activity where teachers upload source files and choose the subject, grade level, and learner level. Agentic AI uses that material to create a structured, subject-tailored lesson with explanations, examples, practice, audio, quizzes, and assessments. AI evaluates learner submissions against assessment rubrics, provides feedback, and produces grades. Teachers review and edit generated lessons before publishing, then review, adjust, and give final approval to assessment results. Lesson delivery, submissions, and gradebook integration remain within Moodle.",
+    "improvement": "Replaces much of the repetitive work of drafting lessons and initially marking learner submissions with a connected AI-assisted workflow. Teachers can start from their own materials, review a prepared lesson, and focus on teaching and the decisions that need their expertise. Learners receive activities tailored to the subject material and feedback on their work. The teacher retains final control over published content and grades.",
     "stack": [
       "Moodle",
       "PHP",
@@ -105,7 +105,7 @@ export const projects = [
     "repository": "https://github.com/RhodasDemissew/AI-Agentic-English-Tutor",
     "image": "/images/systems-first-ai.png",
     "imageAlt": "Systems - First AI biology lesson showing research ethics vocabulary and interactive learning cards",
-    "note": "Active development. Teachers review generated lessons and assessment results before wider classroom use."
+    "note": "Active development. Teachers review generated lessons and retain final approval of assessment results."
   },
   {
     "number": "05",
@@ -172,10 +172,10 @@ export const experience = [
     "role": "LMS Developer & Administrator",
     "organization": "Dr. Nega Education Center (DNEC)",
     "location": "Part-Time, Remote | Employer in Ohio, USA",
-    "description": "Building a more inclusive Moodle-based learning environment that addresses both access to learning materials and the administrative work behind teaching. Text-heavy content can create barriers for learners who benefit from listening, while teachers need practical ways to prepare activities and follow student progress. My work includes text-to-speech support and Systems - First AI, a subject-adaptive lesson tool spanning different subjects, alongside course organization, navigation, roles, permissions, and platform administration. I also developed a connected Student Information System so staff and learners can access Moodle grade information through focused interfaces. The goal is to offer more ways to engage with course content, make academic information easier to understand, and reduce repetitive preparation and reporting work. Ongoing maintenance includes scheduled tasks, backups, database support, and troubleshooting.",
+    "description": "Building a more inclusive Moodle-based learning environment that addresses both access to learning materials and the administrative work behind teaching. Text-heavy content can create barriers for learners who benefit from listening, while teachers need practical ways to prepare activities and follow student progress. My work includes text-to-speech support and Systems - First AI, which creates subject-tailored lessons from uploaded files and provides AI grading under teacher oversight, alongside course organization, navigation, roles, permissions, and platform administration. I also developed a connected Student Information System so staff and learners can access Moodle grade information through focused interfaces. The goal is to offer more ways to engage with course content, make academic information easier to understand, and reduce repetitive preparation and reporting work. Ongoing maintenance includes scheduled tasks, backups, database support, and troubleshooting.",
     "bullets": [
       "Build and administer an inclusive Moodle-based learning platform, incorporating text-to-speech support so learners can engage with written content through audio as well as reading.",
-      "Develop Systems - First AI, a subject-adaptive Moodle lesson tool with teacher review and publishing, extending AI-assisted preparation beyond English to subject-relevant activities and assessments.",
+      "Develop Systems - First AI to generate subject-tailored lessons from uploaded course materials and provide AI grading and feedback, with teachers retaining final approval.",
       "Developed a Moodle-connected SIS to simplify access to student records and grades; maintain courses, roles, permissions, backups, scheduled tasks, and platform support."
     ]
   }
